@@ -1,0 +1,243 @@
+/* Main Container */
+.verify-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #eef2ff, #f5f3ff, #e0e7ff);
+}
+
+/* Verification Card */
+.verify-card {
+    width: 100%;
+    max-width: 460px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(79, 70, 229, 0.10);
+    box-sizing: border-box;
+    text-align: center;
+}
+
+/* Verification Icon */
+.verify-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    color: #4f46e5;
+    background: #eef2ff;
+    border-radius: 50%;
+}
+
+/* Heading */
+.verify-card h1 {
+    color: #1e293b;
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+/* Description */
+.verify-description {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0 0 24px;
+}
+
+/* Email Input */
+.verify-email {
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 22px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.2s;
+}
+
+.verify-email:focus {
+    border-color: #6366f1;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+/* OTP Input Container */
+.otp-input-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+/* Individual OTP Boxes */
+.otp-box {
+    width: 48px;
+    height: 53px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #4f46e5;
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    outline: none;
+    transition: 0.2s;
+}
+
+.otp-box:focus {
+    border: 2px solid #4f46e5;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+/* OTP Information */
+.otp-info {
+    color: #94a3b8;
+    font-size: 12px;
+    margin: 0 0 20px;
+}
+
+/* Verify Button */
+.verify-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.verify-button:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4338ca, #6d28d9);
+    transform: translateY(-2px);
+}
+
+.verify-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Success Message */
+.verify-card .success {
+    padding: 12px;
+    margin: 18px 0;
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+/* Error Message */
+.verify-card .error {
+    padding: 12px;
+    margin: 18px 0;
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+/* Resend Section */
+.resend-section {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.resend-section p {
+    color: #64748b;
+    font-size: 13px;
+    margin: 0 0 10px;
+}
+
+/* Resend Button */
+.resend-button {
+    background: transparent;
+    border: none;
+    color: #4f46e5;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.resend-button:hover:not(:disabled) {
+    color: #4338ca;
+    text-decoration: underline;
+}
+
+.resend-button:disabled {
+    color: #94a3b8;
+    cursor: not-allowed;
+}
+
+/* Back to Login */
+.back-login {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.back-login:hover {
+    color: #4f46e5;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .verify-container {
+        padding: 16px;
+    }
+
+    .verify-card {
+        padding: 28px 20px;
+    }
+
+    .verify-card h1 {
+        font-size: 23px;
+    }
+
+    .otp-input-container {
+        gap: 7px;
+    }
+
+    .otp-box {
+        width: 42px;
+        height: 48px;
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 350px) {
+    .otp-input-container {
+        gap: 5px;
+    }
+
+    .otp-box {
+        width: 37px;
+        height: 44px;
+    }
+}

@@ -1,0 +1,85 @@
+/* Main Dashboard */
+.admin-dashboard {
+    padding: 10px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Dashboard Heading */
+.admin-dashboard h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 25px;
+}
+
+/* Dashboard Information Card */
+.dashboard-info-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    max-width: 650px;
+}
+
+/* Welcome Message */
+.dashboard-info-card h3 {
+    font-size: 22px;
+    color: #4f46e5;
+    margin: 0 0 20px;
+    font-weight: 600;
+}
+
+/* Dashboard Details */
+.dashboard-info-card p {
+    font-size: 15px;
+    color: #475569;
+    margin: 14px 0;
+    padding: 12px 15px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+/* Error Message */
+.dashboard-error {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Dashboard Loading */
+.dashboard-loading {
+    color: #64748b;
+    font-size: 16px;
+    padding: 20px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .admin-dashboard h1 {
+        font-size: 23px;
+    }
+
+    .dashboard-info-card {
+        padding: 20px;
+    }
+
+    .dashboard-info-card h3 {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 480px) {
+    .admin-dashboard h1 {
+        font-size: 21px;
+    }
+
+    .dashboard-info-card {
+        padding: 16px;
+    }
+}

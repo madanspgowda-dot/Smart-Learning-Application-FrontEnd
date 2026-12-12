@@ -1,0 +1,381 @@
+/* =========================================
+   ADMIN COURSES PAGE
+========================================= */
+
+.admin-courses {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: #1e293b;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.admin-courses h1 {
+    margin: 0 0 10px;
+    color: #1e293b;
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+.admin-courses > p {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* =========================================
+   SUCCESS / ERROR MESSAGE
+========================================= */
+
+.course-message {
+    padding: 13px 17px;
+    margin: 18px 0;
+    border-radius: 9px;
+    background: #eef2ff;
+    color: #4338ca;
+    border: 1px solid #c7d2fe;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =========================================
+   COURSE FORM
+========================================= */
+
+.course-form {
+    max-width: 750px;
+    padding: 28px;
+    margin: 25px 0 35px;
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+}
+
+.course-form h2 {
+    margin: 0 0 25px;
+    color: #1e293b;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+/* =========================================
+   INPUT FIELDS
+========================================= */
+
+.course-form input,
+.course-form textarea {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    margin-bottom: 18px;
+    box-sizing: border-box;
+    border: 1px solid #dbe2ec;
+    border-radius: 9px;
+    background: #f8fafc;
+    color: #1e293b;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: all 0.25s ease;
+}
+
+.course-form input {
+    height: 48px;
+}
+
+.course-form textarea {
+    min-height: 125px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.course-form input::placeholder,
+.course-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.course-form input:focus,
+.course-form textarea:focus {
+    background: #ffffff;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+/* =========================================
+   FORM BUTTONS
+========================================= */
+
+.course-form button {
+    padding: 12px 21px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Add / Update */
+
+.course-form button[type="submit"] {
+    background: linear-gradient(135deg, #6366f1, #4f46e5);
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.2);
+}
+
+.course-form button[type="submit"]:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* Cancel */
+
+.course-form button[type="button"] {
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.course-form button[type="button"]:hover {
+    background: #e2e8f0;
+}
+
+/* =========================================
+   COURSE LIST HEADER
+========================================= */
+
+.course-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 35px 0 20px;
+}
+
+.course-list-header h2 {
+    margin: 0;
+    color: #1e293b;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.course-count {
+    padding: 7px 13px;
+    border-radius: 20px;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* =========================================
+   COURSE GRID
+========================================= */
+
+.course-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* =========================================
+   COURSE CARD
+========================================= */
+
+.course-card {
+    padding: 23px !important;
+    margin: 0 !important;
+    border: 1px solid #e8edf5 !important;
+    border-radius: 13px !important;
+    background: #ffffff;
+    box-shadow: 0 3px 13px rgba(15, 23, 42, 0.04);
+    transition: all 0.25s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-4px);
+    border-color: #c7d2fe !important;
+    box-shadow: 0 9px 23px rgba(79, 70, 229, 0.09);
+}
+
+.course-card h3 {
+    margin: 0 0 13px;
+    color: #312e81;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.course-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 10px 0;
+}
+
+/* Lesson information */
+
+.course-lessons {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    margin: 12px 0 !important;
+    border-radius: 7px;
+    background: #eef2ff;
+    color: #4338ca !important;
+    font-size: 12px !important;
+    font-weight: 700;
+}
+
+/* =========================================
+   COURSE ACTION BUTTONS
+========================================= */
+
+.course-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.course-actions button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 10px 17px;
+    border: none;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+/* Edit */
+
+.course-edit-button {
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+.course-edit-button:hover {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+/* Delete */
+
+.course-delete-button {
+    background: #fff1f2;
+    color: #e11d48;
+}
+
+.course-delete-button:hover {
+    background: #e11d48;
+    color: #ffffff;
+}
+
+/* =========================================
+   EMPTY COURSE MESSAGE
+========================================= */
+
+.no-courses {
+    padding: 40px 20px;
+    text-align: center;
+    color: #94a3b8;
+    background: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+/* =========================================
+   LOADING
+========================================= */
+
+.courses-loading {
+    padding: 50px;
+    text-align: center;
+    color: #4f46e5;
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .course-list {
+        grid-template-columns: 1fr;
+    }
+
+    .course-form {
+        max-width: 100%;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .admin-courses {
+        padding: 15px;
+    }
+
+    .admin-courses h1 {
+        font-size: 24px;
+    }
+
+    .course-form {
+        padding: 20px;
+    }
+
+    .course-form h2 {
+        font-size: 19px;
+    }
+
+    .course-list-header h2 {
+        font-size: 19px;
+    }
+
+    .course-card {
+        padding: 18px !important;
+    }
+
+    .course-actions {
+        flex-wrap: wrap;
+    }
+
+    .course-actions button {
+        flex: 1;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .course-form button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .course-actions {
+        flex-direction: column;
+    }
+
+}

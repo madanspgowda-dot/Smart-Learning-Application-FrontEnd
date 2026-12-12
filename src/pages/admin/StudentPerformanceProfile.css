@@ -1,0 +1,390 @@
+/* =========================================
+   STUDENT PERFORMANCE PROFILE
+========================================= */
+
+.student-profile {
+    width: 100%;
+    min-height: 100vh;
+    color: #1e293b;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.profile-back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 17px;
+    margin-bottom: 25px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.profile-back-button:hover {
+    background: #4f46e5;
+    border-color: #4f46e5;
+    color: #ffffff;
+    transform: translateX(-3px);
+}
+
+/* =========================================
+   PROFILE HEADER
+========================================= */
+
+.profile-header {
+    position: relative;
+    padding: 30px;
+    margin-bottom: 28px;
+    border-radius: 15px;
+    background: linear-gradient(120deg, #312e81, #4f46e5, #6366f1);
+    color: #ffffff;
+    box-shadow: 0 8px 22px rgba(79, 70, 229, 0.16);
+    overflow: hidden;
+}
+
+.profile-header::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    right: -65px;
+    top: -100px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.profile-header h2 {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 10px;
+    font-size: 28px;
+    font-weight: 750;
+    letter-spacing: -0.5px;
+}
+
+.profile-header p {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 13px;
+    color: #e0e7ff;
+    font-size: 15px;
+}
+
+.profile-header span {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    padding: 7px 13px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================================
+   PERFORMANCE STATISTICS
+========================================= */
+
+.profile-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.profile-stat-card {
+    position: relative;
+    padding: 23px;
+    min-height: 155px;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #edf0f7;
+    border-radius: 13px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+    transition: all 0.25s ease;
+}
+
+.profile-stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 9px 24px rgba(15, 23, 42, 0.09);
+    border-color: #c7d2fe;
+}
+
+.profile-stat-card svg {
+    width: 23px;
+    height: 23px;
+    padding: 11px;
+    border-radius: 10px;
+    color: #4f46e5;
+    background: #eef2ff;
+}
+
+.profile-stat-card h3 {
+    margin: 16px 0 5px;
+    color: #1e293b;
+    font-size: 29px;
+    font-weight: 750;
+    letter-spacing: -0.7px;
+}
+
+.profile-stat-card p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Individual card colors */
+
+.profile-stat-card:nth-child(2) svg {
+    color: #0284c7;
+    background: #e0f2fe;
+}
+
+.profile-stat-card:nth-child(3) svg {
+    color: #16a34a;
+    background: #dcfce7;
+}
+
+.profile-stat-card:nth-child(4) svg {
+    color: #dc2626;
+    background: #fee2e2;
+}
+
+/* =========================================
+   QUIZ HISTORY SECTION
+========================================= */
+
+.profile-history {
+    padding: 25px;
+    background: #ffffff;
+    border: 1px solid #edf0f7;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.profile-history h3 {
+    margin: 0 0 22px;
+    color: #1e293b;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* =========================================
+   TABLE WRAPPER
+========================================= */
+
+.profile-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #edf0f7;
+    border-radius: 10px;
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+.profile-table-wrapper table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.profile-table-wrapper thead {
+    background: #f8fafc;
+}
+
+.profile-table-wrapper th {
+    padding: 16px 18px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.profile-table-wrapper td {
+    padding: 17px 18px;
+    color: #475569;
+    font-size: 13px;
+    font-weight: 500;
+    border-bottom: 1px solid #f1f5f9;
+    white-space: nowrap;
+}
+
+.profile-table-wrapper tbody tr {
+    transition: background 0.2s ease;
+}
+
+.profile-table-wrapper tbody tr:hover {
+    background: #f8faff;
+}
+
+.profile-table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================================
+   PASS BADGE
+========================================= */
+
+.profile-pass {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 13px;
+    border-radius: 20px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* =========================================
+   FAIL BADGE
+========================================= */
+
+.profile-fail {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 13px;
+    border-radius: 20px;
+    background: #fee2e2;
+    color: #dc2626;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* =========================================
+   NO QUIZ ATTEMPTS
+========================================= */
+
+.no-attempts {
+    padding: 35px 15px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+}
+
+/* =========================================
+   LOADING
+========================================= */
+
+.student-profile-loading {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #4f46e5;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* =========================================
+   ERROR
+========================================= */
+
+.student-profile-error {
+    padding: 25px;
+    margin-top: 20px;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    background: #fef2f2;
+    color: #dc2626;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .profile-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .profile-header {
+        padding: 23px 20px;
+    }
+
+    .profile-header h2 {
+        font-size: 23px;
+    }
+
+    .profile-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .profile-stat-card {
+        padding: 17px;
+        min-height: 140px;
+    }
+
+    .profile-stat-card h3 {
+        font-size: 24px;
+    }
+
+    .profile-stat-card p {
+        font-size: 12px;
+    }
+
+    .profile-history {
+        padding: 17px;
+    }
+
+    .profile-history h3 {
+        font-size: 18px;
+    }
+
+    .profile-back-button {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .profile-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-stat-card {
+        min-height: 125px;
+    }
+
+}

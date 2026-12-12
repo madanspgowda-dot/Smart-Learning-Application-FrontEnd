@@ -1,0 +1,350 @@
+/* Main Container */
+.admin-study-materials {
+    width: 100%;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+.study-material-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: white;
+    padding: 25px 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.15);
+}
+
+.study-material-header h2 {
+    font-size: 26px;
+    margin: 0 0 8px;
+}
+
+.study-material-header p {
+    font-size: 14px;
+    margin: 0;
+    color: #e0e7ff;
+}
+
+/* Form Card */
+.study-material-form-card,
+.study-material-list-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    margin-bottom: 30px;
+}
+
+.study-material-form-card h3,
+.study-material-list-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #1e293b;
+    font-size: 21px;
+    margin: 0 0 22px;
+}
+
+/* Material Type Buttons */
+.material-type-buttons {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.material-type-buttons button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #f8fafc;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.material-type-buttons button:hover {
+    border-color: #6366f1;
+    color: #4f46e5;
+}
+
+.material-type-buttons button.active {
+    background: #4f46e5;
+    color: white;
+    border-color: #4f46e5;
+}
+
+/* Form */
+.study-material-form-card form {
+    display: flex;
+    flex-direction: column;
+}
+
+.study-material-form-card label {
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.study-material-form-card input,
+.study-material-form-card select,
+.study-material-form-card textarea {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #334155;
+    background: #ffffff;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.2s;
+}
+
+.study-material-form-card textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.study-material-form-card input:focus,
+.study-material-form-card select:focus,
+.study-material-form-card textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.study-material-form-card input::placeholder,
+.study-material-form-card textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* File Input */
+.study-material-form-card input[type="file"] {
+    background: #f8fafc;
+    cursor: pointer;
+}
+
+/* Add Material Button */
+.add-material-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: fit-content;
+    padding: 12px 22px;
+    background: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-material-button:hover:not(:disabled) {
+    background: #4338ca;
+    transform: translateY(-1px);
+}
+
+.add-material-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Message */
+.study-material-message {
+    padding: 12px 15px;
+    margin: 18px 0 0;
+    border-radius: 8px;
+    background: #eef2ff;
+    color: #4338ca;
+    font-size: 14px;
+}
+
+/* Material Grid */
+.study-material-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.study-material-grid > p {
+    grid-column: 1 / -1;
+    color: #64748b;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+/* Material Item */
+.study-material-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: 0.2s;
+    min-width: 0;
+}
+
+.study-material-item:hover {
+    border-color: #c7d2fe;
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.07);
+}
+
+/* Material Icon */
+.material-item-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background: #eef2ff;
+    color: #4f46e5;
+}
+
+/* Material Information */
+.material-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.material-item-info h4 {
+    font-size: 16px;
+    color: #1e293b;
+    margin: 0 0 7px;
+    overflow-wrap: anywhere;
+}
+
+.material-item-info p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 8px;
+}
+
+.material-item-info span {
+    display: inline-block;
+    font-size: 12px;
+    color: #64748b;
+    margin: 3px 7px 3px 0;
+}
+
+/* Published and Draft Status */
+.material-item-info .published-status,
+.material-item-info .draft-status {
+    padding: 5px 9px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.material-item-info .published-status {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.material-item-info .draft-status {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+/* Action Buttons */
+.material-item-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.material-item-actions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 8px;
+    background: #eef2ff;
+    color: #4f46e5;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.material-item-actions button:hover {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+.material-item-actions .delete-material-button {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.material-item-actions .delete-material-button:hover {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+/* Tablet */
+@media (max-width: 1000px) {
+    .study-material-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .study-material-header {
+        padding: 20px;
+    }
+
+    .study-material-header h2 {
+        font-size: 22px;
+    }
+
+    .study-material-form-card,
+    .study-material-list-card {
+        padding: 18px;
+    }
+
+    .material-type-buttons {
+        flex-direction: column;
+    }
+
+    .material-type-buttons button {
+        width: 100%;
+    }
+
+    .study-material-item {
+        flex-wrap: wrap;
+        padding: 16px;
+    }
+
+    .material-item-info {
+        flex-basis: calc(100% - 70px);
+    }
+
+    .material-item-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .add-material-button {
+        width: 100%;
+    }
+}

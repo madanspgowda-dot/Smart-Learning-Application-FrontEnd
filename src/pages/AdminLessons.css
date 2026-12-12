@@ -1,0 +1,266 @@
+/* Main Container */
+.admin-lessons {
+    width: 100%;
+    padding: 10px 0;
+    box-sizing: border-box;
+}
+
+/* Page Heading */
+.admin-lessons > h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0 0 8px;
+}
+
+.admin-lessons > p {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Course Selection */
+.lesson-course-select {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 25px;
+    max-width: 600px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.03);
+}
+
+.lesson-course-select label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.lesson-course-select select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #334155;
+    background: #ffffff;
+    outline: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.lesson-course-select select:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+/* Lesson Form */
+.lesson-form {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e2e8f0;
+    max-width: 750px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.lesson-form h2 {
+    color: #1e293b;
+    font-size: 21px;
+    margin: 0 0 22px;
+}
+
+/* Form Inputs */
+.lesson-form input,
+.lesson-form textarea {
+    display: block;
+    width: 100%;
+    padding: 13px 14px;
+    margin-bottom: 17px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #334155;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.2s;
+}
+
+.lesson-form textarea {
+    resize: vertical;
+    min-height: 150px;
+    line-height: 1.6;
+}
+
+.lesson-form input:focus,
+.lesson-form textarea:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+.lesson-form input::placeholder,
+.lesson-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+/* Form Buttons */
+.lesson-form button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #4f46e5;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: 0.2s;
+}
+
+.lesson-form button:hover {
+    background: #4338ca;
+    transform: translateY(-1px);
+}
+
+/* Cancel Button */
+.lesson-form .cancel-button {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.lesson-form .cancel-button:hover {
+    background: #cbd5e1;
+}
+
+/* Lesson List */
+.lesson-list {
+    width: 100%;
+}
+
+.lesson-list > h2 {
+    font-size: 22px;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+/* Empty and Loading Messages */
+.lesson-list > p {
+    color: #64748b;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+/* Lesson Card */
+.lesson-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.03);
+    transition: 0.2s;
+}
+
+.lesson-card:hover {
+    border-color: #c7d2fe;
+    box-shadow: 0 5px 16px rgba(79, 70, 229, 0.08);
+}
+
+.lesson-card h3 {
+    font-size: 17px;
+    color: #334155;
+    margin: 0 0 10px;
+}
+
+.lesson-card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #64748b;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Lesson Action Buttons */
+.lesson-actions {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.lesson-actions button {
+    padding: 9px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #eef2ff;
+    color: #4f46e5;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.lesson-actions button:hover {
+    background: #4f46e5;
+    color: #ffffff;
+}
+
+/* Delete Button */
+.lesson-actions .delete-button {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.lesson-actions .delete-button:hover {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+    .admin-lessons > h1 {
+        font-size: 24px;
+    }
+
+    .lesson-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .lesson-actions {
+        width: 100%;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .admin-lessons > h1 {
+        font-size: 21px;
+    }
+
+    .lesson-course-select,
+    .lesson-form {
+        padding: 17px;
+    }
+
+    .lesson-card {
+        padding: 17px;
+    }
+
+    .lesson-actions button {
+        flex: 1;
+    }
+
+    .lesson-form button {
+        margin-bottom: 8px;
+    }
+}

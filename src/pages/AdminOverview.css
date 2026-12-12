@@ -1,0 +1,97 @@
+/* Charts Layout */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.chart-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    min-width: 0;
+}
+
+.chart-card h3 {
+    color: #1e293b;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.chart-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.completion-summary {
+    text-align: center;
+    color: #475569;
+    margin-top: 10px;
+}
+
+.completion-summary strong {
+    color: #16a34a;
+    font-size: 22px;
+}
+
+.empty-chart {
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #64748b;
+    text-align: center;
+}
+
+@media (max-width: 1000px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* Student Growth Chart */
+
+.growth-chart-card {
+    background: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.growth-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.growth-header h3 {
+    color: #1e293b;
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.growth-header p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.growth-header select {
+    padding: 10px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .growth-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

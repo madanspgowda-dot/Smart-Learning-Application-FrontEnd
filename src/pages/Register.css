@@ -1,0 +1,89 @@
+/* Register Page */
+.auth-card.register-card {
+    max-width: 460px;
+}
+
+/* Register Heading */
+.auth-card.register-card h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* Register Form */
+.auth-card.register-card form {
+    margin-top: 25px;
+}
+
+/* Input Fields */
+.auth-card.register-card input {
+    padding: 14px 15px;
+    margin-bottom: 18px;
+}
+
+/* Register Button */
+.auth-card.register-card form button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Button Hover */
+.auth-card.register-card form button:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4338ca, #6d28d9);
+    transform: translateY(-2px);
+}
+
+/* Disabled Button */
+.auth-card.register-card form button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Error Message */
+.auth-card.register-card .error {
+    padding: 12px;
+    margin-top: 18px;
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* Login Link */
+.auth-card.register-card > p:last-child {
+    margin-top: 25px;
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.auth-card.register-card > p:last-child a {
+    color: #4f46e5;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-card.register-card > p:last-child a:hover {
+    text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .auth-card.register-card {
+        padding: 28px 22px;
+    }
+
+    .auth-card.register-card h1 {
+        font-size: 24px;
+    }
+}

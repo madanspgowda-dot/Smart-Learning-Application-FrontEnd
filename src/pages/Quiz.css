@@ -1,0 +1,246 @@
+/* Main Quiz Container */
+.quiz-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px 0 40px;
+    box-sizing: border-box;
+}
+
+/* Quiz Heading */
+.quiz-container > h1 {
+    color: #1e293b;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+/* Question Counter */
+.quiz-container > p {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 22px;
+}
+
+/* Quiz Card */
+.quiz-card {
+    background: #ffffff;
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04);
+}
+
+/* Question */
+.quiz-card > h2 {
+    color: #1e293b;
+    font-size: 21px;
+    line-height: 1.6;
+    margin: 0 0 25px;
+    overflow-wrap: anywhere;
+}
+
+/* Options Container */
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+/* Answer Options */
+.quiz-options button {
+    width: 100%;
+    padding: 16px 18px;
+    background: #f8fafc;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 15px;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover Effect */
+.quiz-options button:hover {
+    background: #eef2ff;
+    border-color: #818cf8;
+}
+
+/* Selected Answer */
+.quiz-options button.selected {
+    background: #eef2ff;
+    border: 2px solid #4f46e5;
+    color: #4338ca;
+    font-weight: 600;
+}
+
+/* Navigation */
+.quiz-navigation {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid #e2e8f0;
+}
+
+/* Navigation Buttons */
+.quiz-navigation button {
+    min-width: 130px;
+    padding: 12px 22px;
+    background: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quiz-navigation button:hover:not(:disabled) {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+.quiz-navigation button:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+/* Loading, Error and Empty Messages */
+.quiz-container > h2,
+.quiz-container + h2 {
+    color: #64748b;
+    font-size: 19px;
+    padding: 25px;
+}
+
+/* Quiz Result */
+.quiz-result {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Result Heading */
+.quiz-result h1 {
+    color: #1e293b;
+    font-size: 30px;
+    margin: 0 0 20px;
+}
+
+/* Pass / Fail Result */
+.quiz-result h2 {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #eef2ff;
+    color: #4f46e5;
+    border-radius: 25px;
+    font-size: 20px;
+    margin: 0 0 20px;
+}
+
+/* Score */
+.quiz-result h3 {
+    color: #334155;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+/* Correct and Wrong Answers */
+.quiz-result p {
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 20px 7px;
+    border-radius: 8px;
+    background: #dcfce7;
+    color: #15803d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.quiz-result p:nth-of-type(2) {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Back to Dashboard */
+.quiz-result a {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 13px 25px;
+    background: #4f46e5;
+    color: #ffffff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.quiz-result a:hover {
+    background: #4338ca;
+    transform: translateY(-2px);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .quiz-container > h1 {
+        font-size: 24px;
+    }
+
+    .quiz-card {
+        padding: 23px;
+    }
+
+    .quiz-result {
+        padding: 30px 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    .quiz-container > h1 {
+        font-size: 22px;
+    }
+
+    .quiz-card {
+        padding: 18px;
+    }
+
+    .quiz-card > h2 {
+        font-size: 18px;
+    }
+
+    .quiz-options button {
+        padding: 13px;
+        font-size: 14px;
+    }
+
+    .quiz-navigation {
+        flex-direction: column;
+    }
+
+    .quiz-navigation button {
+        width: 100%;
+    }
+
+    .quiz-result h1 {
+        font-size: 24px;
+    }
+
+    .quiz-result p {
+        margin: 7px 3px;
+    }
+}
