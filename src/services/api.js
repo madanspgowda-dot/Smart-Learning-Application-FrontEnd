@@ -1,10 +1,13 @@
-
 import axios from "axios";
 import { Capacitor } from "@capacitor/core";
 
-const API_BASE_URL = Capacitor.isNativePlatform()
-    ? "http://10.0.2.2:8080/api"
-    : "http://localhost:8080/api";
+// API Configuration
+const API_BASE_URL =
+    import.meta.env.VITE_API_URL ||
+    (Capacitor.isNativePlatform()
+        ? "http://10.0.2.2:8080/api"
+        : "http://localhost:8080/api"
+    );
 
 // Main API instance
 const api = axios.create({
@@ -24,9 +27,7 @@ const refreshApi = axios.create({
 
 // Identify public authentication endpoints
 function isPublicAuthRequest(url = "") {
-
     const cleanUrl = url.split("?")[0];
-
     return cleanUrl.startsWith("/auth/");
 }
 
@@ -82,9 +83,7 @@ api.interceptors.response.use(
         const refreshToken = localStorage.getItem("refreshToken");
 
         if (!refreshToken) {
-
             clearSession();
-
             return Promise.reject(error);
         }
 
@@ -116,9 +115,7 @@ api.interceptors.response.use(
 
                 })
                 .finally(() => {
-
                     refreshPromise = null;
-
                 });
             }
 
